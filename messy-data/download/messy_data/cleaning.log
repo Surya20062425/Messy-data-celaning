@@ -1,0 +1,163 @@
+2026-08-13 19:26:21 | INFO     | Messy Data Aggregator started at 2026-08-13T19:26:21.531504
+2026-08-13 19:26:21 | INFO     | Working directory: /home/z/my-project/download/messy_data
+2026-08-13 19:26:21 | INFO     | Loading CSV: /home/z/my-project/download/messy_data/store_sales.csv
+2026-08-13 19:26:21 | INFO     | CSV raw rows: 200, columns: ['Order ID', ' Date ', 'Customer Name', 'Email', 'Product', 'Category', 'Price', 'Quantity', 'Store Location']
+2026-08-13 19:26:21 | INFO     | Loading JSON: /home/z/my-project/download/messy_data/api_sales.json
+2026-08-13 19:26:21 | INFO     | JSON raw records: 180
+2026-08-13 19:26:21 | INFO     | Loading Excel: /home/z/my-project/download/messy_data/online_sales.xlsx
+2026-08-13 19:26:21 | INFO     | Excel raw rows: 220, columns: ['order_id', 'date', 'customer_name', 'email', 'product', 'category', 'unit_price', 'qty', 'region']
+2026-08-13 19:26:21 | INFO     | Excel: dropped 58 fully-empty rows
+2026-08-13 19:26:21 | INFO     | --- Cleaning CSV rows ---
+2026-08-13 19:26:21 | WARNING  | Dropped row 0 (ORD-0001): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 4 (ORD-0005): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 7 (ORD-0008): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 8 (ORD-0009): Missing critical field 'quantity'
+2026-08-13 19:26:21 | INFO     | Row 14 (ORD-0015): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 15 (ORD-0016): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 19 (ORD-0020): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 20 (ORD-0021): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 22 (ORD-0023): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 32 (ORD-0033): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 33 (ORD-0034): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 39 (ORD-0040): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 43 (ORD-0044): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 46 (ORD-0047): Modified — Non-positive quantity -5 -> set to 1
+2026-08-13 19:26:21 | WARNING  | Dropped row 61 (ORD-0062): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 66 (ORD-0067): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 69 (ORD-0070): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 77 (ORD-0078): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 89 (ORD-0090): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 96 (ORD-0097): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 102 (ORD-0103): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 104 (ORD-0105): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 115 (ORD-0116): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 128 (ORD-0129): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 140 (ORD-0141): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 146 (ORD-0147): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 152 (ORD-0153): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 154 (ORD-0155): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 155 (ORD-0156): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 161 (ORD-0162): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 162 (ORD-0163): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 165 (ORD-0166): Missing critical field 'quantity'
+2026-08-13 19:26:21 | INFO     | Row 170 (ORD-0171): Modified — Non-positive quantity -7 -> set to 1
+2026-08-13 19:26:21 | WARNING  | Dropped row 177 (ORD-0178): Missing critical field 'price'
+2026-08-13 19:26:21 | WARNING  | Dropped row 182 (ORD-0183): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 194 (ORD-0195): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 195 (ORD-0196): Modified — Non-positive quantity -8 -> set to 1
+2026-08-13 19:26:21 | INFO     | Row 196 (ORD-0197): Missing category — will be filled as 'Unknown'
+2026-08-13 19:26:21 | INFO     | CSV: kept 172 / 200 rows
+2026-08-13 19:26:21 | INFO     | --- Cleaning JSON rows ---
+2026-08-13 19:26:21 | WARNING  | Dropped row 1 (TXN-00002): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 6 (TXN-00007): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 27 (TXN-00028): Missing critical field 'quantity'
+2026-08-13 19:26:21 | INFO     | Row 30 (TXN-00031): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 31 (TXN-00032): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 38 (TXN-00039): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 44 (TXN-00045): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 46 (TXN-00047): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 53 (TXN-00054): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 77 (TXN-00078): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 80 (TXN-00081): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 81 (TXN-00082): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 83 (TXN-00084): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 85 (TXN-00086): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 90 (TXN-00091): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 98 (TXN-00099): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 102 (TXN-00103): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 105 (TXN-00106): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 106 (TXN-00107): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 108 (TXN-00109): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 120 (TXN-00121): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 122 (TXN-00123): Missing critical field 'quantity'
+2026-08-13 19:26:21 | INFO     | Row 131 (TXN-00132): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 134 (TXN-00135): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 139 (TXN-00140): Missing critical field 'quantity'
+2026-08-13 19:26:21 | INFO     | Row 147 (TXN-00148): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 153 (TXN-00154): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 158 (TXN-00159): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 160 (TXN-00161): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 163 (TXN-00164): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | Row 165 (TXN-00166): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | WARNING  | Dropped row 170 (TXN-00171): Missing critical field 'quantity'
+2026-08-13 19:26:21 | WARNING  | Dropped row 173 (TXN-00174): Missing critical field 'price'
+2026-08-13 19:26:21 | INFO     | Row 178 (TXN-00179): Missing category -> 'Unknown'
+2026-08-13 19:26:21 | INFO     | JSON: kept 164 / 180 rows
+2026-08-13 19:26:21 | INFO     | --- Cleaning Excel rows ---
+2026-08-13 19:26:21 | WARNING  | Dropped row 0 (EORD-0001): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 1 (EORD-0002): Non-positive price -7.71
+2026-08-13 19:26:21 | WARNING  | Dropped row 10 (EORD-0013): Non-positive price -2.96
+2026-08-13 19:26:21 | WARNING  | Dropped row 15 (EORD-0019): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 35 (EORD-0045): Non-positive price -15.57
+2026-08-13 19:26:21 | WARNING  | Dropped row 38 (EORD-0049): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 46 (EORD-0062): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 53 (EORD-0073): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 59 (EORD-0082): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 96 (EORD-0133): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 99 (EORD-0137): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 101 (EORD-0139): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 106 (EORD-0145): Non-positive price 0.0
+2026-08-13 19:26:21 | WARNING  | Dropped row 148 (EORD-0204): Non-positive price -12.99
+2026-08-13 19:26:21 | INFO     | Excel: kept 148 / 162 rows
+2026-08-13 19:26:21 | INFO     | === MERGING 3 DataFrames with Polars concat ===
+2026-08-13 19:26:21 | INFO     | Merged shape: 484 rows x 10 columns
+2026-08-13 19:26:21 | INFO     | Saved CSV: /home/z/my-project/download/messy_data/merged_clean_sales.csv (484 rows)
+2026-08-13 19:26:21 | INFO     | Saved Parquet: /home/z/my-project/download/messy_data/merged_clean_sales.parquet (484 rows)
+2026-08-13 19:26:21 | INFO     | 
+========== FINAL SUMMARY ==========
+2026-08-13 19:26:21 | INFO     | Total rows: 484
+2026-08-13 19:26:21 | INFO     | Columns: ['source', 'order_id', 'date', 'customer_name', 'email', 'product', 'category', 'price', 'quantity', 'location', 'total']
+2026-08-13 19:26:21 | INFO     | Schema:
+Schema({'source': String, 'order_id': String, 'date': String, 'customer_name': String, 'email': String, 'product': String, 'category': String, 'price': Float64, 'quantity': Int64, 'location': String, 'total': Float64})
+2026-08-13 19:26:21 | INFO     | 
+Rows by source:
+2026-08-13 19:26:21 | INFO     |   csv: 172
+2026-08-13 19:26:21 | INFO     |   excel: 148
+2026-08-13 19:26:21 | INFO     |   json_api: 164
+2026-08-13 19:26:21 | INFO     | 
+Rows by category:
+2026-08-13 19:26:21 | INFO     |   Sports: 124
+2026-08-13 19:26:21 | INFO     |   Electronics: 116
+2026-08-13 19:26:21 | INFO     |   Stationery: 110
+2026-08-13 19:26:21 | INFO     |   Home & Kitchen: 109
+2026-08-13 19:26:21 | INFO     |   Unknown: 25
+2026-08-13 19:26:21 | INFO     | 
+Price stats:
+2026-08-13 19:26:21 | INFO     |   Min:  3.09
+2026-08-13 19:26:21 | INFO     |   Max:  499.31
+2026-08-13 19:26:21 | INFO     |   Mean: 244.53
+2026-08-13 19:26:21 | INFO     |   Median: 239.62
+2026-08-13 19:26:21 | INFO     | 
+Date range: 2024-01-04 to 2024-12-30
+2026-08-13 19:26:21 | INFO     | Null counts per column:
+2026-08-13 19:26:21 | INFO     |   customer_name: 10 nulls
+2026-08-13 19:26:21 | INFO     |   email: 3 nulls
+2026-08-13 19:26:21 | INFO     | ==================================
+
+2026-08-13 19:26:21 | INFO     | Preview (first 10 rows):
+2026-08-13 19:26:21 | INFO     | 
+shape: (10, 11)
+┌──────────┬───────────┬────────────┬──────────────┬───┬────────┬──────────┬─────────────┬─────────┐
+│ source   ┆ order_id  ┆ date       ┆ customer_nam ┆ … ┆ price  ┆ quantity ┆ location    ┆ total   │
+│ ---      ┆ ---       ┆ ---        ┆ e            ┆   ┆ ---    ┆ ---      ┆ ---         ┆ ---     │
+│ str      ┆ str       ┆ str        ┆ ---          ┆   ┆ f64    ┆ i64      ┆ str         ┆ f64     │
+│          ┆           ┆            ┆ str          ┆   ┆        ┆          ┆             ┆         │
+╞══════════╪═══════════╪════════════╪══════════════╪═══╪════════╪══════════╪═════════════╪═════════╡
+│ excel    ┆ EORD-0207 ┆ 2024-01-04 ┆ Mario White  ┆ … ┆ 189.2  ┆ 7        ┆ Morocco     ┆ 1324.4  │
+│ json_api ┆ TXN-00011 ┆ 2024-01-05 ┆ null         ┆ … ┆ 318.69 ┆ 9        ┆ web         ┆ 2868.21 │
+│ excel    ┆ EORD-0040 ┆ 2024-01-07 ┆ David Miles  ┆ … ┆ 274.71 ┆ 9        ┆ Italy       ┆ 2472.39 │
+│ csv      ┆ ORD-0050  ┆ 2024-01-08 ┆ Steven       ┆ … ┆ 64.89  ┆ 1        ┆ North       ┆ 64.89   │
+│          ┆           ┆            ┆ Miller       ┆   ┆        ┆          ┆ Robert      ┆         │
+│ excel    ┆ EORD-0096 ┆ 2024-01-08 ┆ Kara         ┆ … ┆ 285.97 ┆ 1        ┆ French      ┆ 285.97  │
+│          ┆           ┆            ┆ Ferguson     ┆   ┆        ┆          ┆ Polynesia   ┆         │
+│ csv      ┆ ORD-0011  ┆ 2024-01-10 ┆ Anthony      ┆ … ┆ 30.85  ┆ 3        ┆ Jamesmouth  ┆ 92.55   │
+│          ┆           ┆            ┆ Rodriguez    ┆   ┆        ┆          ┆             ┆         │
+│ json_api ┆ TXN-00020 ┆ 2024-01-10 ┆ Chase        ┆ … ┆ 316.11 ┆ 9        ┆ mobile      ┆ 2844.99 │
+│          ┆           ┆            ┆ Bennett      ┆   ┆        ┆          ┆             ┆         │
+│ excel    ┆ EORD-0152 ┆ 2024-01-12 ┆ Mr.          ┆ … ┆ 151.85 ┆ 1        ┆ Cyprus      ┆ 151.85  │
+│          ┆           ┆            ┆ Johnathan    ┆   ┆        ┆          ┆             ┆         │
+│          ┆           ┆            ┆ Galloway     ┆   ┆        ┆          ┆             ┆         │
+│ json_api ┆ TXN-00131 ┆ 2024-01-12 ┆ Oscar Parker ┆ … ┆ 208.16 ┆ 3        ┆ mobile      ┆ 624.48  │
+│ csv      ┆ ORD-0028  ┆ 2024-01-13 ┆ Marc Hart    ┆ … ┆ 176.87 ┆ 4        ┆ West Nicole ┆ 707.48  │
+└──────────┴───────────┴────────────┴──────────────┴───┴────────┴──────────┴─────────────┴─────────┘
+2026-08-13 19:26:21 | INFO     | DONE. Log file: /home/z/my-project/download/messy_data/cleaning.log

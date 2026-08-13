@@ -1,0 +1,2369 @@
+{
+  "sales": [
+    {
+      "transaction_id": "TXN-00001",
+      "timestamp": "2024-01-28T00:00:00+00:00",
+      "customer": {
+        "name": "Margaret Shepard",
+        "email": "christina32@example.com"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 374.42,
+      "quantity": 1,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00002",
+      "timestamp": "2024-08-29T00:00:00+05:30",
+      "customer": {
+        "name": null,
+        "email": "spencerzhang@example.com"
+      },
+      "product": "Pen Set",
+      "category": "Stationery",
+      "price": null,
+      "quantity": 13,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00003",
+      "timestamp": "2024-11-23T00:00:00+00:00",
+      "customer": {
+        "name": "Joshua Ruiz",
+        "email": "kathleenbecker@example.net"
+      },
+      "product": "Pen Set",
+      "category": "Stationery",
+      "price": 212.94,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00004",
+      "timestamp": "2024-05-02T00:00:00+05:30",
+      "customer": {
+        "name": "Angela Griffin",
+        "email": "christian91@example.org"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 156.46,
+      "quantity": 11,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00005",
+      "timestamp": "2024-03-24T00:00:00",
+      "customer": {
+        "name": "Stephanie Harris",
+        "email": "franklinbond@example.com"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 354.53,
+      "quantity": 3,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00006",
+      "timestamp": "2024-08-07T00:00:00Z",
+      "customer": {
+        "name": "Daniel Aguilar",
+        "email": "nolansean@example.org"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": "386.16",
+      "quantity": 9,
+      "channel": "mobile",
+      "discount_code": "SAVE46"
+    },
+    {
+      "transaction_id": "TXN-00007",
+      "timestamp": "2024-10-20T00:00:00+05:30",
+      "customer": {
+        "name": "Jose Bryant",
+        "email": "hansenemily@example.com"
+      },
+      "product": "Throw Pillow",
+      "category": null,
+      "price": "129.05",
+      "quantity": 8,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00008",
+      "timestamp": "2024-12-01T00:00:00",
+      "customer": {
+        "name": "Jennifer Velasquez",
+        "email": "bethwilliams@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 277.32,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00009",
+      "timestamp": "2024-01-24T00:00:00",
+      "customer": {
+        "name": "Kimberly Brown",
+        "email": "andersenthomas@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 91.31,
+      "quantity": 9,
+      "channel": "mobile",
+      "discount_code": "SAVE22"
+    },
+    {
+      "transaction_id": "TXN-00010",
+      "timestamp": "2024-07-07T00:00:00",
+      "customer": {
+        "name": "Randy Cannon",
+        "email": "ybrooks@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 370.3,
+      "quantity": 3,
+      "channel": "web",
+      "notes": "Heart radio product much president girl."
+    },
+    {
+      "transaction_id": "TXN-00011",
+      "timestamp": "2024-01-05T00:00:00Z",
+      "customer": {
+        "name": null,
+        "email": "victorialong@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 318.69,
+      "quantity": 9,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00012",
+      "timestamp": "2024-04-28T00:00:00",
+      "customer": {
+        "name": "Courtney Smith",
+        "email": "goodsteven@example.net"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": "356.40",
+      "quantity": 3,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00013",
+      "timestamp": "2024-05-01T00:00:00Z",
+      "customer": {
+        "name": "Kim Morrow",
+        "email": "stevenmoore@example.org"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 218.62,
+      "quantity": 6,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00014",
+      "timestamp": "2024-02-25T00:00:00+00:00",
+      "customer": {
+        "name": "Molly Rodriguez",
+        "email": "bmendez@example.org"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 69.78,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00015",
+      "timestamp": "2024-06-04T00:00:00+05:30",
+      "customer": {
+        "name": "Brian Johnson",
+        "email": "sanchezbradley@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 47.03,
+      "quantity": 7,
+      "channel": "in-store",
+      "discount_code": "SAVE29"
+    },
+    {
+      "transaction_id": "TXN-00016",
+      "timestamp": "2024-08-19T00:00:00+00:00",
+      "customer": {
+        "name": "Daniel Shields",
+        "email": "taylorvictoria@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 17.48,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00017",
+      "timestamp": "2024-02-13T00:00:00Z",
+      "customer": {
+        "name": "Monique Flores",
+        "email": "joel28@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 343.76,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00018",
+      "timestamp": "2024-01-26T00:00:00+00:00",
+      "customer": {
+        "name": "Donald Hawkins",
+        "email": "conniesimmons@example.com"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": 63.02,
+      "quantity": 7,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00019",
+      "timestamp": "2024-01-18T00:00:00+00:00",
+      "customer": {
+        "name": "Gregory Schneider",
+        "email": "ufloyd@example.net"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 141.36,
+      "quantity": 7,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00020",
+      "timestamp": "2024-01-10T00:00:00",
+      "customer": {
+        "name": "Chase Bennett",
+        "email": "oallen@example.com"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 316.11,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00021",
+      "timestamp": "2024-05-23T00:00:00+05:30",
+      "customer": {
+        "name": "Brianna Ford",
+        "email": "harttammy@example.net"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": "299.36",
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00022",
+      "timestamp": "2024-10-21T00:00:00",
+      "customer": {
+        "name": "Jasmine Scott",
+        "email": "deborah75@example.org"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 382.49,
+      "quantity": 13,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00023",
+      "timestamp": "2024-10-17T00:00:00+00:00",
+      "customer": {
+        "name": "Sandra Williams",
+        "email": "mnunez@example.org"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 352.31,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00024",
+      "timestamp": "2024-09-01T00:00:00+05:30",
+      "customer": {
+        "name": "Chelsea Gill",
+        "email": "timothybooth@example.com"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": "301.62",
+      "quantity": 13,
+      "channel": "mobile",
+      "discount_code": "SAVE19"
+    },
+    {
+      "transaction_id": "TXN-00025",
+      "timestamp": "2024-07-05T00:00:00+05:30",
+      "customer": {
+        "name": "Terry Lewis",
+        "email": "suzannewilson@example.com"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 387.63,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00026",
+      "timestamp": "2024-10-14T00:00:00Z",
+      "customer": {
+        "name": "Melissa Padilla",
+        "email": "jherman@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 325.29,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00027",
+      "timestamp": "2024-10-17T00:00:00+05:30",
+      "customer": {
+        "name": "Jamie Ferguson",
+        "email": "kyle58@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 425.67,
+      "quantity": 2,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00028",
+      "timestamp": "2024-11-21T00:00:00+05:30",
+      "customer": {
+        "name": "Robert Bowen",
+        "email": "robin55@example.com"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 174.71,
+      "quantity": null,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00029",
+      "timestamp": "2024-01-25T00:00:00",
+      "customer": {
+        "name": "Sean Figueroa",
+        "email": "greensarah@example.net"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 393.93,
+      "quantity": 6,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00030",
+      "timestamp": "2024-01-18T00:00:00Z",
+      "customer": {
+        "name": null,
+        "email": "mphillips@example.com"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": "83.00",
+      "quantity": 3,
+      "channel": "in-store",
+      "discount_code": "SAVE15"
+    },
+    {
+      "transaction_id": "TXN-00031",
+      "timestamp": "2024-11-30T00:00:00+00:00",
+      "customer": {
+        "name": "Kelly Sanchez",
+        "email": "jonathan77@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": null,
+      "price": 352.84,
+      "quantity": 7,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00032",
+      "timestamp": "2024-02-19T00:00:00+05:30",
+      "customer": {
+        "name": "Robert Jackson",
+        "email": "iwhite@example.net"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 330.97,
+      "quantity": null,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00033",
+      "timestamp": "2024-03-28T00:00:00Z",
+      "customer": {
+        "name": "Kelly Combs",
+        "email": "landryelizabeth@example.org"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": "101.44",
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00034",
+      "timestamp": "2024-07-08T00:00:00+00:00",
+      "customer": {
+        "name": "Ryan Hall",
+        "email": "albertwagner@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 94.07,
+      "quantity": 1,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00035",
+      "timestamp": "2024-07-30T00:00:00+00:00",
+      "customer": {
+        "name": "Mark Peck",
+        "email": "bhopkins@example.org"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 334.73,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00036",
+      "timestamp": "2024-01-18T00:00:00+00:00",
+      "customer": {
+        "name": "Jennifer Smith",
+        "email": "amanda40@example.net"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 41.32,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00037",
+      "timestamp": "2024-03-16T00:00:00Z",
+      "customer": {
+        "name": "Megan Drake",
+        "email": "danieldavis@example.org"
+      },
+      "product": "Pen Set",
+      "category": "Stationery",
+      "price": 102.55,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00038",
+      "timestamp": "2024-09-24T00:00:00",
+      "customer": {
+        "name": "Manuel King",
+        "email": "joseph61@example.com"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 393.69,
+      "quantity": 2,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00039",
+      "timestamp": "2024-07-29T00:00:00Z",
+      "customer": {
+        "name": "Judy Sanchez",
+        "email": "kevinclayton@example.org"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": null,
+      "quantity": 3,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00040",
+      "timestamp": "2024-12-19T00:00:00+00:00",
+      "customer": {
+        "name": null,
+        "email": "davisnicholas@example.net"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 199.1,
+      "quantity": 13,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00041",
+      "timestamp": "2024-06-02T00:00:00",
+      "customer": {
+        "name": "Mark Warner",
+        "email": "porterryan@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 486.29,
+      "quantity": 8,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00042",
+      "timestamp": "2024-01-29T00:00:00+00:00",
+      "customer": {
+        "name": "Shannon Davis",
+        "email": "hallrachel@example.net"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 380.22,
+      "quantity": 10,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00043",
+      "timestamp": "2024-08-21T00:00:00+05:30",
+      "customer": {
+        "name": "Karen Williams",
+        "email": "cohenjuan@example.net"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 418.81,
+      "quantity": 11,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00044",
+      "timestamp": "2024-08-30T00:00:00Z",
+      "customer": {
+        "name": "Amanda Mcfarland",
+        "email": "alexis39@example.org"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 297.83,
+      "quantity": 1,
+      "channel": "mobile",
+      "discount_code": "SAVE46"
+    },
+    {
+      "transaction_id": "TXN-00045",
+      "timestamp": "2024-12-12T00:00:00+00:00",
+      "customer": {
+        "name": "Michelle Sanders",
+        "email": "evansanne@example.net"
+      },
+      "product": "Cutting Board",
+      "category": null,
+      "price": 428.83,
+      "quantity": 1,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00046",
+      "timestamp": "2024-06-05T00:00:00Z",
+      "customer": {
+        "name": "Jasmine Mosley",
+        "email": "patrick21@example.net"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 113.44,
+      "quantity": 11,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00047",
+      "timestamp": "2024-07-10T00:00:00Z",
+      "customer": {
+        "name": "Haley Davis",
+        "email": "marypeterson@example.net"
+      },
+      "product": "Monitor Stand",
+      "category": null,
+      "price": 5.66,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00048",
+      "timestamp": "2024-05-03T00:00:00+05:30",
+      "customer": {
+        "name": "Jennifer Ayala",
+        "email": "walterskristen@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 95.8,
+      "quantity": 12,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00049",
+      "timestamp": "2024-01-19T00:00:00+00:00",
+      "customer": {
+        "name": "Henry Pugh MD",
+        "email": "nmiller@example.com"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 453.63,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00050",
+      "timestamp": "2024-05-12T00:00:00+00:00",
+      "customer": {
+        "name": "Michelle Miller",
+        "email": "normanbowers@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 148.3,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00051",
+      "timestamp": "2024-03-01T00:00:00",
+      "customer": {
+        "name": null,
+        "email": "gstewart@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 131.76,
+      "quantity": 4,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00052",
+      "timestamp": "2024-03-18T00:00:00+00:00",
+      "customer": {
+        "name": "Eric Ward",
+        "email": "curtis12@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 207.72,
+      "quantity": 3,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00053",
+      "timestamp": "2024-03-31T00:00:00Z",
+      "customer": {
+        "name": "Justin Russell",
+        "email": null
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 244.81,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00054",
+      "timestamp": "2024-08-07T00:00:00",
+      "customer": {
+        "name": "Hector Davis",
+        "email": "michelle04@example.com"
+      },
+      "product": "Mechanical Keyboard",
+      "category": null,
+      "price": 66.44,
+      "quantity": 1,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00055",
+      "timestamp": "2024-05-07T00:00:00+00:00",
+      "customer": {
+        "name": "Bradley Santana",
+        "email": "ashleyjackson@example.com"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 339.01,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00056",
+      "timestamp": "2024-09-25T00:00:00Z",
+      "customer": {
+        "name": "Derrick Adams",
+        "email": "bryanhamilton@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 229.05,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00057",
+      "timestamp": "2024-03-08T00:00:00+00:00",
+      "customer": {
+        "name": "Richard Ward",
+        "email": "jennifersimpson@example.net"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 11.52,
+      "quantity": 1,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00058",
+      "timestamp": "2024-02-25T00:00:00+05:30",
+      "customer": {
+        "name": null,
+        "email": "stephentaylor@example.org"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": "297.77",
+      "quantity": 12,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00059",
+      "timestamp": "2024-12-05T00:00:00Z",
+      "customer": {
+        "name": "Evelyn Oliver",
+        "email": "scott69@example.org"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 151.95,
+      "quantity": 10,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00060",
+      "timestamp": "2024-05-14T00:00:00+00:00",
+      "customer": {
+        "name": "Larry Dominguez",
+        "email": "zedwards@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 100.92,
+      "quantity": 12,
+      "channel": "mobile",
+      "notes": "Same plan whose site for."
+    },
+    {
+      "transaction_id": "TXN-00061",
+      "timestamp": "2024-12-08T00:00:00",
+      "customer": {
+        "name": "Richard Diaz",
+        "email": "brittanygardner@example.net"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 453.62,
+      "quantity": 5,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00062",
+      "timestamp": "2024-03-30T00:00:00+05:30",
+      "customer": {
+        "name": "Alyssa Acosta",
+        "email": "samuelcarter@example.net"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": "133.53",
+      "quantity": 14,
+      "channel": "web",
+      "discount_code": "SAVE18"
+    },
+    {
+      "transaction_id": "TXN-00063",
+      "timestamp": "2024-11-14T00:00:00Z",
+      "customer": {
+        "name": "Ryan Pope",
+        "email": "ttaylor@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 165.67,
+      "quantity": 8,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00064",
+      "timestamp": "2024-03-26T00:00:00+05:30",
+      "customer": {
+        "name": "Christian Henderson",
+        "email": "mjones@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 400.34,
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00065",
+      "timestamp": "2024-07-02T00:00:00+05:30",
+      "customer": {
+        "name": "Kimberly Mclean",
+        "email": "ystephens@example.com"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 92.27,
+      "quantity": 8,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00066",
+      "timestamp": "2024-12-26T00:00:00+00:00",
+      "customer": {
+        "name": "Robin Wheeler",
+        "email": "rodriguezjohn@example.net"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 132.28,
+      "quantity": 2,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00067",
+      "timestamp": "2024-03-17T00:00:00+05:30",
+      "customer": {
+        "name": null,
+        "email": "gabriel90@example.net"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 332.52,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00068",
+      "timestamp": "2024-04-24T00:00:00",
+      "customer": {
+        "name": "Miss Jennifer Goodwin",
+        "email": "grodriguez@example.com"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": "485.12",
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00069",
+      "timestamp": "2024-07-25T00:00:00",
+      "customer": {
+        "name": null,
+        "email": "williamstone@example.net"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": "373.12",
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00070",
+      "timestamp": "2024-01-28T00:00:00+00:00",
+      "customer": {
+        "name": "Connie Brooks",
+        "email": "lbarton@example.net"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 475.27,
+      "quantity": 6,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00071",
+      "timestamp": "2024-11-20T00:00:00Z",
+      "customer": {
+        "name": "Haley Johnson",
+        "email": "phillipssamantha@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 3.09,
+      "quantity": 14,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00072",
+      "timestamp": "2024-07-20T00:00:00+00:00",
+      "customer": {
+        "name": "Todd Thomas",
+        "email": "matthew38@example.com"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 306.2,
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00073",
+      "timestamp": "2024-09-15T00:00:00+00:00",
+      "customer": {
+        "name": "Brent Bowen",
+        "email": null
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 229.77,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00074",
+      "timestamp": "2024-03-06T00:00:00+05:30",
+      "customer": {
+        "name": "Austin Williams",
+        "email": "johnsonmatthew@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 346.52,
+      "quantity": 10,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00075",
+      "timestamp": "2024-03-09T00:00:00+00:00",
+      "customer": {
+        "name": "Carly Riggs",
+        "email": "zacharyarnold@example.com"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": 485.3,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00076",
+      "timestamp": "2024-05-28T00:00:00Z",
+      "customer": {
+        "name": "Tina Hall",
+        "email": "lsoto@example.net"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 102.04,
+      "quantity": 9,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00077",
+      "timestamp": "2024-12-07T00:00:00",
+      "customer": {
+        "name": "Jennifer Mclaughlin",
+        "email": "shannonjordan@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 282.01,
+      "quantity": 1,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00078",
+      "timestamp": "2024-03-23T00:00:00Z",
+      "customer": {
+        "name": "Christine Goodwin",
+        "email": "raylauren@example.net"
+      },
+      "product": "USB-C Hub",
+      "category": null,
+      "price": 335.78,
+      "quantity": 9,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00079",
+      "timestamp": "2024-05-01T00:00:00Z",
+      "customer": {
+        "name": "Gabriel Ellis",
+        "email": "emily78@example.net"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 371.71,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00080",
+      "timestamp": "2024-08-14T00:00:00+00:00",
+      "customer": {
+        "name": "James Long",
+        "email": "baileymegan@example.net"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 103.14,
+      "quantity": 10,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00081",
+      "timestamp": "2024-02-08T00:00:00+00:00",
+      "customer": {
+        "name": "Michael Mcbride",
+        "email": "powerslawrence@example.org"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": null,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00082",
+      "timestamp": "2024-03-20T00:00:00+05:30",
+      "customer": {
+        "name": "Clayton Steele",
+        "email": "ibarnes@example.net"
+      },
+      "product": "Wireless Mouse",
+      "category": null,
+      "price": 166.62,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00083",
+      "timestamp": "2024-09-26T00:00:00+00:00",
+      "customer": {
+        "name": "Cody Reid",
+        "email": "angelaburns@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 38.29,
+      "quantity": 7,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00084",
+      "timestamp": "2024-11-12T00:00:00",
+      "customer": {
+        "name": "Ryan Harvey",
+        "email": "stephanie72@example.org"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": null,
+      "quantity": 8,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00085",
+      "timestamp": "2024-06-13T00:00:00",
+      "customer": {
+        "name": "Tracey Wagner",
+        "email": "fortiz@example.com"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 479.52,
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00086",
+      "timestamp": "2024-11-29T00:00:00+00:00",
+      "customer": {
+        "name": "Jill Jackson",
+        "email": "flynnjeffrey@example.org"
+      },
+      "product": "Desk Organizer",
+      "category": null,
+      "price": 244.42,
+      "quantity": 9,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00087",
+      "timestamp": "2024-02-23T00:00:00+00:00",
+      "customer": {
+        "name": "Joshua Jackson",
+        "email": "xcunningham@example.com"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 432.74,
+      "quantity": 2,
+      "channel": "in-store",
+      "notes": "Member of environmental myself yard my series."
+    },
+    {
+      "transaction_id": "TXN-00088",
+      "timestamp": "2024-04-01T00:00:00Z",
+      "customer": {
+        "name": "Jessica Robinson",
+        "email": "pgarcia@example.org"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": "20.87",
+      "quantity": 11,
+      "channel": "mobile",
+      "notes": "Themselves allow enjoy television beautiful."
+    },
+    {
+      "transaction_id": "TXN-00089",
+      "timestamp": "2024-11-12T00:00:00+05:30",
+      "customer": {
+        "name": "Autumn Cain",
+        "email": "lisamatthews@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 268.34,
+      "quantity": 2,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00090",
+      "timestamp": "2024-07-14T00:00:00",
+      "customer": {
+        "name": "Lisa Patterson",
+        "email": null
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 142.19,
+      "quantity": 13,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00091",
+      "timestamp": "2024-11-27T00:00:00Z",
+      "customer": {
+        "name": "Rachel Li",
+        "email": null
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 339.28,
+      "quantity": null,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00092",
+      "timestamp": "2024-06-25T00:00:00+00:00",
+      "customer": {
+        "name": "Laura Patel",
+        "email": "mariopadilla@example.com"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 153.73,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00093",
+      "timestamp": "2024-10-08T00:00:00",
+      "customer": {
+        "name": "Tiffany Robertson",
+        "email": "taylorkaren@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 425.98,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00094",
+      "timestamp": "2024-04-09T00:00:00Z",
+      "customer": {
+        "name": "Wendy Camacho",
+        "email": "jacquelineanderson@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 51.82,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00095",
+      "timestamp": "2024-04-23T00:00:00",
+      "customer": {
+        "name": "Sandra Juarez",
+        "email": "kburns@example.net"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 4.41,
+      "quantity": 8,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00096",
+      "timestamp": "2024-05-23T00:00:00+00:00",
+      "customer": {
+        "name": "Jason Hayes",
+        "email": "powellkara@example.net"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 89.53,
+      "quantity": 15,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00097",
+      "timestamp": "2024-01-19T00:00:00Z",
+      "customer": {
+        "name": "Jackie Clements",
+        "email": "brandi17@example.net"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 385.05,
+      "quantity": 4,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00098",
+      "timestamp": "2024-07-05T00:00:00+05:30",
+      "customer": {
+        "name": "Heather Brown",
+        "email": "brobinson@example.org"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": "251.55",
+      "quantity": 9,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00099",
+      "timestamp": "2024-07-02T00:00:00+05:30",
+      "customer": {
+        "name": "Frank Campbell MD",
+        "email": "ashleewashington@example.com"
+      },
+      "product": "Coffee Mug",
+      "category": null,
+      "price": 368.48,
+      "quantity": null,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00100",
+      "timestamp": "2024-01-24T00:00:00+05:30",
+      "customer": {
+        "name": "Pamela Williams",
+        "email": "ksmith@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 235.89,
+      "quantity": 14,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00101",
+      "timestamp": "2024-10-27T00:00:00+05:30",
+      "customer": {
+        "name": "William Patterson",
+        "email": "nicoleturner@example.com"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 189.57,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00102",
+      "timestamp": "2024-03-25T00:00:00+00:00",
+      "customer": {
+        "name": "Isaac Miller",
+        "email": "brettgarrett@example.net"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": "251.91",
+      "quantity": 12,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00103",
+      "timestamp": "2024-09-02T00:00:00",
+      "customer": {
+        "name": "Cynthia Rios",
+        "email": "smiththomas@example.org"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": null,
+      "quantity": null,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00104",
+      "timestamp": "2024-03-26T00:00:00Z",
+      "customer": {
+        "name": "Kelly Wallace",
+        "email": "dominguezlisa@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": "445.61",
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00105",
+      "timestamp": "2024-08-29T00:00:00",
+      "customer": {
+        "name": "Karen Perez",
+        "email": "crosscurtis@example.com"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 109.86,
+      "quantity": 3,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00106",
+      "timestamp": "2024-02-05T00:00:00+00:00",
+      "customer": {
+        "name": "Edwin Reyes",
+        "email": "darlenebyrd@example.org"
+      },
+      "product": "Water Bottle",
+      "category": null,
+      "price": 461.32,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00107",
+      "timestamp": "2024-01-20T00:00:00+05:30",
+      "customer": {
+        "name": "Alejandra Santos",
+        "email": "nbell@example.net"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 238.98,
+      "quantity": null,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00108",
+      "timestamp": "2024-08-07T00:00:00+00:00",
+      "customer": {
+        "name": "Tamara Jensen",
+        "email": "fheath@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 437.65,
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00109",
+      "timestamp": "2024-02-12T00:00:00Z",
+      "customer": {
+        "name": "Bryce Blair",
+        "email": "sylvia52@example.org"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": null,
+      "quantity": 1,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00110",
+      "timestamp": "2024-06-10T00:00:00",
+      "customer": {
+        "name": "Bradley Tran",
+        "email": "kimberly04@example.org"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 327.96,
+      "quantity": 7,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00111",
+      "timestamp": "2024-10-12T00:00:00",
+      "customer": {
+        "name": "Katrina Adkins",
+        "email": "debbie37@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 377.97,
+      "quantity": 13,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00112",
+      "timestamp": "2024-12-24T00:00:00+00:00",
+      "customer": {
+        "name": "Jonathan Wheeler",
+        "email": "hatfieldsarah@example.org"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 374.4,
+      "quantity": 11,
+      "channel": "in-store",
+      "discount_code": "SAVE34"
+    },
+    {
+      "transaction_id": "TXN-00113",
+      "timestamp": "2024-08-29T00:00:00",
+      "customer": {
+        "name": "Ryan Fisher",
+        "email": "kathrynbest@example.org"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 402.57,
+      "quantity": 15,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00114",
+      "timestamp": "2024-11-23T00:00:00",
+      "customer": {
+        "name": "Austin Baker",
+        "email": "livingstonstacy@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 472.96,
+      "quantity": 1,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00115",
+      "timestamp": "2024-12-01T00:00:00+05:30",
+      "customer": {
+        "name": "Lori Mason",
+        "email": "zhenderson@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 337.66,
+      "quantity": 7,
+      "channel": "in-store",
+      "notes": "Mrs check base bad TV window choice."
+    },
+    {
+      "transaction_id": "TXN-00116",
+      "timestamp": "2024-10-13T00:00:00Z",
+      "customer": {
+        "name": "Kevin Hines",
+        "email": "collinssamuel@example.org"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 459.74,
+      "quantity": 7,
+      "channel": "in-store",
+      "discount_code": "SAVE21"
+    },
+    {
+      "transaction_id": "TXN-00117",
+      "timestamp": "2024-06-23T00:00:00+05:30",
+      "customer": {
+        "name": "Brandon Hamilton",
+        "email": "dsalazar@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 280.19,
+      "quantity": 12,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00118",
+      "timestamp": "2024-08-22T00:00:00",
+      "customer": {
+        "name": "Mary Thompson",
+        "email": "zimmermanjacqueline@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 379.21,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00119",
+      "timestamp": "2024-10-01T00:00:00+05:30",
+      "customer": {
+        "name": "Gregory Holmes PhD",
+        "email": "gary24@example.net"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": 207.38,
+      "quantity": 6,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00120",
+      "timestamp": "2024-05-17T00:00:00+00:00",
+      "customer": {
+        "name": "Patricia Johnson",
+        "email": "enelson@example.com"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": 178.06,
+      "quantity": 12,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00121",
+      "timestamp": "2024-07-01T00:00:00+00:00",
+      "customer": {
+        "name": "Laura Jones",
+        "email": "ddixon@example.com"
+      },
+      "product": "Cutting Board",
+      "category": null,
+      "price": 417.79,
+      "quantity": 1,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00122",
+      "timestamp": "2024-10-21T00:00:00Z",
+      "customer": {
+        "name": "Carol Moore",
+        "email": "shannonemily@example.org"
+      },
+      "product": "Backpack",
+      "category": "Sports",
+      "price": 311.09,
+      "quantity": 10,
+      "channel": "web",
+      "discount_code": "SAVE37"
+    },
+    {
+      "transaction_id": "TXN-00123",
+      "timestamp": "2024-12-17T00:00:00+00:00",
+      "customer": {
+        "name": "Jordan Williams",
+        "email": "sanchezthomas@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 252.23,
+      "quantity": null,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00124",
+      "timestamp": "2024-04-05T00:00:00Z",
+      "customer": {
+        "name": "Cassidy Horne",
+        "email": "tranrobin@example.net"
+      },
+      "product": "Water Bottle",
+      "category": "Sports",
+      "price": 182.07,
+      "quantity": 4,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00125",
+      "timestamp": "2024-03-08T00:00:00+00:00",
+      "customer": {
+        "name": "Courtney Wright",
+        "email": "joseph19@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 141.25,
+      "quantity": 4,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00126",
+      "timestamp": "2024-09-12T00:00:00+00:00",
+      "customer": {
+        "name": "Michael Williams",
+        "email": "lindajarvis@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 403.21,
+      "quantity": 5,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00127",
+      "timestamp": "2024-04-20T00:00:00Z",
+      "customer": {
+        "name": "John Campbell",
+        "email": "mark87@example.org"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 51.29,
+      "quantity": 9,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00128",
+      "timestamp": "2024-12-13T00:00:00+00:00",
+      "customer": {
+        "name": "Eddie Mueller",
+        "email": "stevenvargas@example.com"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 207.05,
+      "quantity": 6,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00129",
+      "timestamp": "2024-05-26T00:00:00",
+      "customer": {
+        "name": "Dr. Morgan Payne PhD",
+        "email": "adamortiz@example.org"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 445.03,
+      "quantity": 11,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00130",
+      "timestamp": "2024-06-09T00:00:00Z",
+      "customer": {
+        "name": "Makayla Steele",
+        "email": "tapiaaaron@example.net"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 41.4,
+      "quantity": 13,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00131",
+      "timestamp": "2024-01-12T00:00:00+00:00",
+      "customer": {
+        "name": "Oscar Parker",
+        "email": "alyssaallen@example.com"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 208.16,
+      "quantity": 3,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00132",
+      "timestamp": "2024-07-22T00:00:00+05:30",
+      "customer": {
+        "name": "Valerie Thomas",
+        "email": "christopher38@example.com"
+      },
+      "product": "Sticky Notes",
+      "category": null,
+      "price": "275.11",
+      "quantity": 4,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00133",
+      "timestamp": "2024-01-15T00:00:00+05:30",
+      "customer": {
+        "name": "Jacqueline Villegas",
+        "email": "carpenterwilliam@example.net"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 67.37,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00134",
+      "timestamp": "2024-11-21T00:00:00",
+      "customer": {
+        "name": "Angela Bradley",
+        "email": "ibates@example.org"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 296.23,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00135",
+      "timestamp": "2024-09-24T00:00:00+00:00",
+      "customer": {
+        "name": "Samuel Howe",
+        "email": "vhaynes@example.com"
+      },
+      "product": "Running Shoes",
+      "category": null,
+      "price": "79.55",
+      "quantity": 8,
+      "channel": "mobile",
+      "discount_code": "SAVE37"
+    },
+    {
+      "transaction_id": "TXN-00136",
+      "timestamp": "2024-04-06T00:00:00",
+      "customer": {
+        "name": "Dillon Jones",
+        "email": "derekcarrillo@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 398.78,
+      "quantity": 14,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00137",
+      "timestamp": "2024-11-09T00:00:00Z",
+      "customer": {
+        "name": "Christopher Owens",
+        "email": "wmartinez@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 259.27,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00138",
+      "timestamp": "2024-04-06T00:00:00Z",
+      "customer": {
+        "name": null,
+        "email": "qparker@example.org"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 137.52,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00139",
+      "timestamp": "2024-04-21T00:00:00Z",
+      "customer": {
+        "name": "Robert Torres",
+        "email": "lewismelissa@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": "46.92",
+      "quantity": 1,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00140",
+      "timestamp": "2024-02-06T00:00:00",
+      "customer": {
+        "name": "David Kelly",
+        "email": "byrdjorge@example.org"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 29.91,
+      "quantity": null,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00141",
+      "timestamp": "2024-04-11T00:00:00",
+      "customer": {
+        "name": "Jared Chavez",
+        "email": "codygarcia@example.org"
+      },
+      "product": "Desk Organizer",
+      "category": "Stationery",
+      "price": 125.08,
+      "quantity": 5,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00142",
+      "timestamp": "2024-04-11T00:00:00Z",
+      "customer": {
+        "name": "Antonio Norman",
+        "email": "davidcolon@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 128.15,
+      "quantity": 6,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00143",
+      "timestamp": "2024-01-22T00:00:00",
+      "customer": {
+        "name": "Teresa Miller",
+        "email": "samantha10@example.org"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 199.11,
+      "quantity": 11,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00144",
+      "timestamp": "2024-12-25T00:00:00+05:30",
+      "customer": {
+        "name": "Matthew Lamb",
+        "email": "steinmaria@example.com"
+      },
+      "product": "USB-C Hub",
+      "category": "Electronics",
+      "price": 31.77,
+      "quantity": 13,
+      "channel": "mobile",
+      "notes": "Amount leave collection off."
+    },
+    {
+      "transaction_id": "TXN-00145",
+      "timestamp": "2024-01-21T00:00:00",
+      "customer": {
+        "name": "Jennifer Johnson",
+        "email": "nthompson@example.org"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": "180.36",
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00146",
+      "timestamp": "2024-05-31T00:00:00Z",
+      "customer": {
+        "name": "Jeremy Hernandez",
+        "email": "deborahporter@example.net"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 36.3,
+      "quantity": 15,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00147",
+      "timestamp": "2024-10-02T00:00:00",
+      "customer": {
+        "name": "Brandon Reyes",
+        "email": "zgonzalez@example.net"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": "161.70",
+      "quantity": 7,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00148",
+      "timestamp": "2024-04-01T00:00:00+05:30",
+      "customer": {
+        "name": "Zachary Stephens",
+        "email": "mayokimberly@example.com"
+      },
+      "product": "Mechanical Keyboard",
+      "category": null,
+      "price": 23.8,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00149",
+      "timestamp": "2024-02-06T00:00:00+05:30",
+      "customer": {
+        "name": "Richard Cooper",
+        "email": "paul20@example.com"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 26.44,
+      "quantity": 13,
+      "channel": "in-store",
+      "discount_code": "SAVE45"
+    },
+    {
+      "transaction_id": "TXN-00150",
+      "timestamp": "2024-01-30T00:00:00Z",
+      "customer": {
+        "name": "Alyssa Cochran",
+        "email": "brian78@example.com"
+      },
+      "product": "Pen Set",
+      "category": "Stationery",
+      "price": 411.36,
+      "quantity": 9,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00151",
+      "timestamp": "2024-05-07T00:00:00+00:00",
+      "customer": {
+        "name": "Yvonne Dickson",
+        "email": "wrightjohn@example.net"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 96.35,
+      "quantity": 11,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00152",
+      "timestamp": "2024-07-24T00:00:00Z",
+      "customer": {
+        "name": "Sylvia Brown",
+        "email": "barbaramcgrath@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 85.07,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00153",
+      "timestamp": "2024-05-03T00:00:00+00:00",
+      "customer": {
+        "name": "Ryan Bruce",
+        "email": "joelstewart@example.net"
+      },
+      "product": "Pen Set",
+      "category": "Stationery",
+      "price": 413.42,
+      "quantity": 7,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00154",
+      "timestamp": "2024-06-03T00:00:00+05:30",
+      "customer": {
+        "name": "Suzanne Johnson",
+        "email": "stacey92@example.net"
+      },
+      "product": "Wireless Mouse",
+      "category": "Electronics",
+      "price": null,
+      "quantity": 12,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00155",
+      "timestamp": "2024-03-20T00:00:00+00:00",
+      "customer": {
+        "name": "Sara Cochran",
+        "email": "lweaver@example.com"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 48.95,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00156",
+      "timestamp": "2024-03-29T00:00:00",
+      "customer": {
+        "name": "Anthony Guzman",
+        "email": "foxaaron@example.net"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 362.34,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00157",
+      "timestamp": "2024-06-20T00:00:00Z",
+      "customer": {
+        "name": "Carlos Love",
+        "email": "brian29@example.net"
+      },
+      "product": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 390.49,
+      "quantity": 12,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00158",
+      "timestamp": "2024-06-12T00:00:00+00:00",
+      "customer": {
+        "name": "Patricia Mathis",
+        "email": "susan56@example.net"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 28.96,
+      "quantity": 8,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00159",
+      "timestamp": "2024-03-08T00:00:00Z",
+      "customer": {
+        "name": "Eric Taylor",
+        "email": "jessicakim@example.net"
+      },
+      "product": "Pen Set",
+      "category": null,
+      "price": 146.31,
+      "quantity": 9,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00160",
+      "timestamp": "2024-07-21T00:00:00+00:00",
+      "customer": {
+        "name": "Marie Thompson",
+        "email": "jeffrey92@example.com"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 241.49,
+      "quantity": 7,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00161",
+      "timestamp": "2024-06-27T00:00:00+00:00",
+      "customer": {
+        "name": "Michael Anderson",
+        "email": "rushstacy@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": null,
+      "price": 336.52,
+      "quantity": 10,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00162",
+      "timestamp": "2024-02-13T00:00:00+05:30",
+      "customer": {
+        "name": "Patricia Bradley",
+        "email": "carriemccall@example.net"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 101.44,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00163",
+      "timestamp": "2024-04-17T00:00:00+00:00",
+      "customer": {
+        "name": "Keith Zuniga",
+        "email": "markmiller@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": "226.13",
+      "quantity": 3,
+      "channel": "in-store",
+      "notes": "Collection those become remember police though."
+    },
+    {
+      "transaction_id": "TXN-00164",
+      "timestamp": "2024-04-12T00:00:00Z",
+      "customer": {
+        "name": null,
+        "email": "nsmith@example.org"
+      },
+      "product": "USB-C Hub",
+      "category": null,
+      "price": "129.21",
+      "quantity": 14,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00165",
+      "timestamp": "2024-04-28T00:00:00",
+      "customer": {
+        "name": "Hayley Buchanan",
+        "email": "williamssamuel@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 433.96,
+      "quantity": 2,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00166",
+      "timestamp": "2024-06-05T00:00:00Z",
+      "customer": {
+        "name": "Stacey Snyder",
+        "email": "ybell@example.org"
+      },
+      "product": "Wireless Mouse",
+      "category": null,
+      "price": 21.8,
+      "quantity": 5,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00167",
+      "timestamp": "2024-07-17T00:00:00+05:30",
+      "customer": {
+        "name": "Rachel Lane",
+        "email": "franciscojones@example.org"
+      },
+      "product": "Running Shoes",
+      "category": "Sports",
+      "price": 406.31,
+      "quantity": 3,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00168",
+      "timestamp": "2024-08-06T00:00:00Z",
+      "customer": {
+        "name": "Fernando Lynn",
+        "email": "petersonpamela@example.org"
+      },
+      "product": "Lamp",
+      "category": "Home & Kitchen",
+      "price": 209.83,
+      "quantity": 9,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00169",
+      "timestamp": "2024-03-10T00:00:00",
+      "customer": {
+        "name": "Kimberly Villanueva",
+        "email": "morgantricia@example.com"
+      },
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "price": 344.88,
+      "quantity": 6,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00170",
+      "timestamp": "2024-03-15T00:00:00+05:30",
+      "customer": {
+        "name": "Jessica Valdez",
+        "email": "gmoore@example.com"
+      },
+      "product": "Monitor Stand",
+      "category": "Electronics",
+      "price": 93.7,
+      "quantity": 15,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00171",
+      "timestamp": "2024-11-09T00:00:00Z",
+      "customer": {
+        "name": "Colton Terry",
+        "email": "donna43@example.org"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 55.17,
+      "quantity": null,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00172",
+      "timestamp": "2024-07-17T00:00:00",
+      "customer": {
+        "name": "Kenneth Larsen",
+        "email": "briansmith@example.org"
+      },
+      "product": "Sticky Notes",
+      "category": "Stationery",
+      "price": 356.58,
+      "quantity": 15,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00173",
+      "timestamp": "2024-08-12T00:00:00",
+      "customer": {
+        "name": "Matthew Greene",
+        "email": "collinclark@example.net"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": "379.37",
+      "quantity": 10,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00174",
+      "timestamp": "2024-10-31T00:00:00+05:30",
+      "customer": {
+        "name": "Bradley Anthony",
+        "email": "kristen77@example.net"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": null,
+      "quantity": 9,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00175",
+      "timestamp": "2024-01-26T00:00:00+00:00",
+      "customer": {
+        "name": "Martin Hughes",
+        "email": "nicole52@example.com"
+      },
+      "product": "Notebook",
+      "category": "Stationery",
+      "price": 259.03,
+      "quantity": 7,
+      "channel": "mobile"
+    },
+    {
+      "transaction_id": "TXN-00176",
+      "timestamp": "2024-02-16T00:00:00+05:30",
+      "customer": {
+        "name": "Jeremiah Baker",
+        "email": "anne21@example.org"
+      },
+      "product": "Coffee Mug",
+      "category": "Home & Kitchen",
+      "price": 232.86,
+      "quantity": 6,
+      "channel": "mobile",
+      "discount_code": "SAVE39"
+    },
+    {
+      "transaction_id": "TXN-00177",
+      "timestamp": "2024-06-14T00:00:00+00:00",
+      "customer": {
+        "name": "Rhonda Gutierrez",
+        "email": "angelarandall@example.net"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": "441.50",
+      "quantity": 9,
+      "channel": "in-store"
+    },
+    {
+      "transaction_id": "TXN-00178",
+      "timestamp": "2024-03-28T00:00:00Z",
+      "customer": {
+        "name": "Joseph Camacho",
+        "email": "parmstrong@example.com"
+      },
+      "product": "Throw Pillow",
+      "category": "Home & Kitchen",
+      "price": 190.58,
+      "quantity": 12,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00179",
+      "timestamp": "2024-03-08T00:00:00+00:00",
+      "customer": {
+        "name": null,
+        "email": "christian08@example.net"
+      },
+      "product": "Desk Organizer",
+      "category": null,
+      "price": 145.81,
+      "quantity": 13,
+      "channel": "web"
+    },
+    {
+      "transaction_id": "TXN-00180",
+      "timestamp": "2024-07-28T00:00:00",
+      "customer": {
+        "name": "Rebecca Byrd",
+        "email": "davidtodd@example.org"
+      },
+      "product": "Cutting Board",
+      "category": "Home & Kitchen",
+      "price": 295.25,
+      "quantity": 9,
+      "channel": "web",
+      "discount_code": "SAVE19"
+    }
+  ],
+  "meta": {
+    "source": "api",
+    "version": "2.1"
+  }
+}
